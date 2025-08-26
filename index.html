@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMS</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/index.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans+KR:wght@100..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <div class="haderlogo">
+                <a href="">
+                    <img src="img/logo_cms.jpg" alt="로고">
+                </a>
+            </div>
+            <div class="menu_bar_fc">
+                <ul class="menu_first_fc">
+                    <li>
+                        <a href="javascript:void(0)">서비스 안내</a>
+                        <ul class="menu_second">
+                            <li>
+                                <a href="javascript:void(0)" class="mid">CMS 안내 </a>
+                                <ul class="menu_third">
+                                    <li><a href="javascript:void(0)">CMS 알아보기</a></li>
+                                    <li><a href="javascript:void(0)">비용 알아보기</a></li>
+                                    <li><a href="javascript:void(0)">부가 서비스</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)" class="mid">CMS 체험</a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)" class="mid">이벤트</a>
+                            </li>
+                            <li><a href="javascript:void(0)" class="mid">협력사 소개</a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)" class="mid">기타서비스</a>
+                                <ul class="menu_third">
+                                    <li>
+                                        <a href="javascript:void(0)">빌링원플러스</a>
+                                    </li>
+                                    <li class="menu_third">
+                                        <a href="javascript:void(0)">트러스빌</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="">서비스 신청</a>
+                        <ul class="menu_second" id="oh">
+                            <li><a href="" class="mid">온라인신청</a></li>
+                            <li><a href="" class="mid">상담신청</a></li>
+                            <li>
+                                <a href="" class="mid">신청방법</a>
+                                <ul class="menu_third">
+                                    <li><a href="">신규 신청</a></li>
+                                    <li><a href="">CMS 현금영수증</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="">서비스 지원</a>
+                        <ul class="menu_second">
+                            <li><a href="" class="mid">공지사항</a></li>
+                            <li><a href="" class="mid">FAQ</a></li>
+                            <li><a href="" class="mid">자료실</a></li>
+                            <li>
+                                <a href="" class="mid">CMS Pro</a>
+                                <ul class="menu_third">
+                                    <li><a href="">송수신 프로그램이란</a></li>
+                                    <li><a href="">CMS Pro 설치</a></li>
+                                    <li><a href="">파일송수신절차</a></li>
+                                    <li><a href="">CMS Pro Tip</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="" class="mid">민원접수</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="">마이페이지</a>
+                        <ul class="menu_second" id="oh">
+                            <li><a href="" class="mid">이용기관</a>
+                                <ul class="menu_third">
+                                    <li><a href="">이용기관마이페이지</a></li>
+                                    <li><a href="">기본정보관리</a></li>
+                                    <li><a href="">승인현황조회</a></li>
+                                    <li><a href="">실시간 계좌조회/등록 내역 조회</a></li>
+                                    <li><a href="">센터 확인 불능내역 조회</a></li>
+                                    <li><a href="">이용기관 정보 변경 신청</a></li>
+                                    <li><a href="">테스트/서비스 실시 신청</a></li>
+                                    <li><a href="">요금조회</a></li>
+                                    <li><a href="">서비스 이용현황</a></li>
+                                    <li><a href="">보증보험 가입금액 조회</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="" class="mid">협력사</a>
+                                <ul class="menu_third">
+                                    <li><a href="">이용기관 정보 조회</a></li>
+                                    <li><a href="">이용기관 정보 변경</a></li>
+                                    <li><a href="">협력사 영업장려금</a></li>
+                                    <li><a href="">협력사 정보 관리</a></li>
+                                    <li><a href="">온라인 신청</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="" class="mid">참가기관</a>
+                                <ul class="menu_third">
+                                    <li><a href="">회원정보수정</a></li>
+                                    <li><a href="">공지사항</a></li>
+                                    <li><a href="">자료실</a></li>
+                                    <li><a href="">실무책임자연락처</a></li>
+                                    <li><a href="">장애대응</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="header_right">
+                <div class="login">
+                    <a href="javascript:void(0)">로그인
+                        <img src="img/arrow.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+            <button class="bbt"></button>
+        </div>
+    </header>
+
+    <nav class="gnd_on">
+        <div class="gnb_container">
+            <ul class="mn1_fc">
+                <li>
+                    <p class="fc toggle-menu">
+                        <img src="img/btn_onlinapply_orange.avif" alt="서비스안내" class="gnb_icon">
+                        서비스 안내
+                    </p>
+                    <div class="mn2_wrap">
+                        <ul class="mn2">
+                            <li>
+                                <p class="fc sub-toggle">
+                                    CMS 안내
+                                    <img src="img/mo_ic_arrow_down.avif" alt="" class="open">
+                                    <img src="img/mo_ic_arrow_up.png" alt="" class="close">
+                                </p>
+                                <div class="mn3_wrap">
+                                    <ul class="mn3">
+                                        <li><a href="javascript:void(0)">CMS 알아보기</a></li>
+                                        <li><a href="javascript:void(0)">비용 알아보기</a></li>
+                                        <li><a href="javascript:void(0)">부가 서비스</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li><a href="javascript:void(0)">CMS 체험</a></li>
+                            <li><a href="javascript:void(0)">이벤트</a></li>
+                            <li><a href="javascript:void(0)">협력사 소개</a></li>
+                            <li>
+                                <p class="fc sub-toggle">
+                                    기타 서비스
+                                    <img src="img/mo_ic_arrow_down.avif" alt="" class="open">
+                                    <img src="img/mo_ic_arrow_up.png" alt="" class="close">
+                                </p>
+                                <div class="mn3_wrap">
+                                    <ul class="mn3">
+                                        <li><a href="javascript:void(0)">빌링원플러스</a></li>
+                                        <li><a href="javascript:void(0)">트러스빌</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <p class="fc toggle-menu">
+                        <img src="img/btn_onlinapply_red.avif" alt="" class="gnb_icon">
+                        서비스 신청
+                    </p>
+                    <div class="mn2_wrap">
+                        <ul class="mn2">
+                            <li><a href="">온라인 신청</a></li>
+                            <li><a href="">상담 신청</a></li>
+                            <li>
+                                <p class="fc sub-toggle">
+                                    신청 방법
+                                    <img src="img/mo_ic_arrow_down.avif" alt="" class="open">
+                                    <img src="img/mo_ic_arrow_up.png" alt="" class="close">
+                                </p>
+                                <div class="mn3_wrap">
+                                    <ul class="mn3">
+                                        <li><a href="">신규신청</a></li>
+                                        <li><a href="">CMS 현금영수증</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <p class="fc toggle-menu">
+                        <img src="img/btn_onlinapply_magenta.avif" alt="서비스지원" class="gnb_icon">
+                        서비스 지원
+                    </p>
+                    <div class="mn2_wrap">
+                        <ul class="mn2">
+                            <li><a href="">공지사항</a></li>
+                            <li><a href="">FAQ</a></li>
+                            <li><a href="">자료실</a></li>
+                            <li>
+                                <p class="fc sub-toggle">
+                                    CMS Pro
+                                    <img src="img/mo_ic_arrow_down.avif" alt="" class="open">
+                                    <img src="img/mo_ic_arrow_up.png" alt="" class="close">
+                                </p>
+                                <div class="mn3_wrap">
+                                    <ul class="mn3">
+                                        <li><a href="">송수신 프로그램이란</a></li>
+                                        <li><a href="">CMS Pro 설치</a></li>
+                                        <li><a href="">파일송수신절차</a></li>
+                                        <li><a href="">CMS Pro Tip</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li><a href="">민원접수</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <p class="fc toggle-menu">
+                        <img src="img/btn_onlinapply_purple.avif" alt="" class="gnb_icon">
+                        마이페이지
+                    </p>
+                    <div class="mn2_wrap">
+                        <ul class="mn2">
+                            <li>
+                                <p class="fc sub-toggle">
+                                    이용기관
+                                    <img src="img/mo_ic_arrow_down.avif" alt="" class="open">
+                                    <img src="img/mo_ic_arrow_up.png" alt="" class="close">
+                                </p>
+                                <div class="mn3_wrap">
+                                    <ul class="mn3">
+                                        <li><a href="">이용기관 마이페이지</a></li>
+                                        <li><a href="">기본정보관리</a></li>
+                                        <li><a href="">승인현황조회</a></li>
+                                        <li><a href="">실시간 계좌조회/등록 내역 조회</a></li>
+                                        <li><a href="">센터 확인 불능내역 조회</a></li>
+                                        <li><a href="">이용기관 정보 변경 신청</a></li>
+                                        <li><a href="">테스트/서비스 실시 신청</a></li>
+                                        <li><a href="">요금조회</a></li>
+                                        <li><a href="">서비스 이용현황</a></li>
+                                        <li><a href="">보증보험 가입 금액 조회</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <p class="fc sub-toggle">
+                                    협력사
+                                    <img src="img/mo_ic_arrow_down.avif" alt="" class="open">
+                                    <img src="img/mo_ic_arrow_up.png" alt="" class="close">
+                                </p>
+                                <div class="mn3_wrap">
+                                    <ul class="mn3">
+                                        <li> <a href="">이용기관 정보 변경</a></li>
+                                        <li><a href="">협력사 영업장려금</a></li>
+                                        <li> <a href="">협력사 정보 관리</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <p class="fc sub-toggle">
+                                    참가기관
+                                    <img src="img/mo_ic_arrow_down.avif" alt="" class="open">
+                                    <img src="img/mo_ic_arrow_up.png" alt="" class="close">
+                                </p>
+                                <div class="mn3_wrap">
+                                    <ul class="mn3">
+                                        <li><a href="">회원정보수정</a></li>
+                                        <li><a href="">공지사항</a></li>
+                                        <li><a href="">자료실</a></li>
+                                        <li><a href="">실무책임자 연락처</a></li>
+                                        <li><a href="">장애대응</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="sidebar">
+        <ul class="fcfdc">
+            <li>
+                <a href="javascript:void(0)" class="icon_box">
+                    <div class="img_box">
+                        <img src="img/icon_side01.avif" alt="" class="ob">
+                        <img src="img/icon_hover_side01.avif" alt="" class="hover">
+                    </div>
+                    <p class="txt">온라인 신청</p>
+                </a>
+            </li>
+            <li>
+                <a href="javascript:void(0)" class="icon_box">
+                    <div class="img_box">
+                        <img src="img/icon_side02.avif" alt="자료실" class="ob">
+                        <img src="img/icon_hover_side02.avif" alt="" class="hover">
+                    </div>
+                    <p class="txt">자료실</p>
+                </a>
+            </li>
+            <li>
+                <a href="javascript:void(0)" class="icon_box">
+                    <div class="img_box">
+                        <img src="img/icon_side03.avif" alt="CMSPro 설치" class="ob">
+                        <img src="img/icon_hover_side03.avif" alt="CMSPro 설치" class="hover">
+                    </div>
+                    <p class="txt">CMSPro 설치</p>
+                </a>
+            </li>
+            <li>
+                <a href="javascript:void(0)" class="icon_box">
+                    <div class="img_box">
+                        <img src="img/icon_side04.avif" alt="마이페이지" class="ob">
+                        <img src="img/icon_hover_side04.avif" alt="마이페이지" class="hover">
+                    </div>
+                    <p class="txt">마이페이지</p>
+                </a>
+            </li>
+            <li>
+                <a href="javascript:void(0)" class="icon_box">
+                    <div class="img_box">
+                        <img src="img/icon_side05.avif" alt="Chat" class="ob">
+                        <img src="img/icon_hover_side05.avif" alt="Chat" class="hover">
+                    </div>
+                    <p class="txt">Chat</p>
+                </a>
+            </li>
+        </ul>
+        <button class="gotop">
+            <span class="img_box">
+                <a href="javascript:void(0)">
+                    <img src="img/btn_top.avif" alt="고탑1" class="bt1">
+                </a>
+                <a href="javascript:void(0)"><img src="img/btn_hover_top.avif" alt="고탑2" class="bt2"></a>
+
+                <img src="img/mo_btn_arrow_top_black_gray.avif" alt="고탑3" class="bt3">
+            </span>
+        </button>
+    </div>
+
+    <main>
+        <section class="main1">
+            <div class="swiper mainpage1">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide img1"></div>
+                    <div class="swiper-slide img2"></div>
+                    <div class="swiper-slide img3"></div>
+                    <div class="swiper-slide img4"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="pause_box">
+                    <button class="play_box">
+                        <img src="https://www.cmsedi.or.kr/resources/images/cms/common/icon_slide_pause01.webp"
+                            alt="재생중">
+                    </button>
+                    <button class="slide_play">
+                        <img src="https://www.cmsedi.or.kr/resources/images/cms/common/icon_slide_play01.webp" alt="멈춤">
+                    </button>
+                </div>
+            </div>
+            <div class="right">
+                <article class="article2">
+                    <h2 class="title">
+                        편리하고 안전한<strong> <br> 금융결제원 CMS 서비스</strong>
+                    </h2>
+                    <ul class="iconn">
+                        <li>
+                            <a href="javascript:void(0)" class="icon1">
+                                <div class="img_box">
+                                    <img src="img/mo_btn_mypage_cyan.avif" alt="iconimg1">
+                                    <img src="img/icon_hover_mypage.avif" alt="" class="iconimg2">
+                                </div>
+                                <div class="text_box">
+                                    <strong>마이페이지</strong><br>바로가기
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:void(0)" class="icon2">
+                                <div class="img_box">
+                                    <img src="img/mo_btn_cost_skyblue.avif" alt="">
+                                    <img src="img/icon_hover_costs.avif" alt="" class="iconimg2">
+                                </div>
+                                <div class="text_box"><strong>도입비용</strong><br>알아보기</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:void(0)" class="icon3">
+                                <div class="img_box">
+                                    <img src="img/mo_btn_consulting_purple.avif" alt="">
+                                    <img src="img/icon_hover_counseling.avif" alt="" class="iconimg2">
+                                </div>
+                                <div class="text_box">
+                                    <strong>상담</strong><br>신청하기
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+                <article class="article3">
+                    <div class="swiper_banner"></div>
+                    <div class="title_box">
+                        <div class="title_left">
+                            <img src="img/icon_notice.avif" alt="">
+                            <h3>알려드립니다</h3>
+                        </div>
+                        <a href="javascript:void(0)">
+                            <span>더보기</span>
+                            <div class="a3img_box">
+                                <img src="img/ic_arrow_right_defult_gray_01.avif" alt="">
+                                <img src="img/ic_arrow_on_blue.avif" alt="">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="swiper article3_sp">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide textb">
+                                <p class="subject">서울보증보험사 온라인 증권 발급업무<br>재계 (시스템 복구 완료) 안내</p>
+                                <p>2025.06.17</p>
+                            </div>
+                            <div class="swiper-slide textb">
+                                <p class="subject">CMS파일 송수신 일시 중단 (6.23월<br>02:30~03:50중 30초 내외) 안내</p>
+                                <p>2025.06.17</p>
+                            </div>
+                            <div class="swiper-slide textb">
+                                <p class="subject">수협중앙회 금융기관코드 신설 안내 <br> (25.9월 4주차 예정)</p>
+                                <p>2025.06.17</p>
+                            </div>
+                        </div>
+                        <div class="play_f">
+                            <div class="swiper-pagination"></div>
+                            <div class="play_box">
+                                <button type="button" class="slide_pause_on">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/common/icon_slide_pause03.webp"
+                                        alt="">
+                                </button>
+                                <button type="button" class="slide_play">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/common/icon_slide_play03.webp"
+                                        alt="">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="main2">
+            <div class="main2_title_box">
+                <h2 class="head_line2">신뢰와 안정의 금융결제원 CMS</h2>
+                <p class="sub_title">30년간의 운영으로 쌓아온 안정적인
+                    자금관리 솔루션을 경험해보세요.</p>
+            </div>
+            <ul>
+                <li class="card_01">
+                    <div class="article_type04">
+                        <img src="img/img_bank.avif" alt="">
+                        <p class="title_title1">
+                            국내 전
+                            <strong>은행 및 <br> 증권사 </strong>
+                            참여
+                        </p>
+                    </div>
+                </li>
+                <li class="card_02">
+                    <div class="article_type04">
+                        <img src="img/img_services.avif" alt="">
+                        <p class="title_title1">
+                            <strong>업계 최초 서비스</strong>
+                            실시 <br>
+                            (SINCE 1995)
+                        </p>
+                    </div>
+                </li>
+                <li class="card_03">
+                    <div class="article_type04">
+                        <img src="img/img_graph.avif" alt="">
+                        <p class="title_title1">
+                            거래 건수 / 금액(연간) <br>
+                            <strong>10억건+&nbsp;&nbsp;110조원+</strong>
+                        </p>
+                    </div>
+                </li>
+            </ul>
+            <a href="javascript:void(0)" class="see">CMS 알아보기
+                <div class="img_box">
+                    <img src="img/ic_arrow_right_defult_gray_01.avif" alt="" class="bsee1">
+                    <img src="img/ic_arrow_right_selected_white_01.avif" alt="" class="bsee2">
+                    <!-- <img src="img/mo_ic_arrow_right_default_white.avif" alt="" class="bsee3"> -->
+                </div>
+            </a>
+        </section>
+        <section class="banner">
+            <div class="left">
+                <h3>미리 체험해 보는 CMS</h3>
+                <p>CMS의 편리한 기능들을 화면을 통해 설명해 드릴게요.</p>
+                <div class="bt_box">
+                    <a href="javascript:void(0)"><span>CMS 체험하기</span>
+                        <div class="img_box">
+                            <img src="img/ic_arrow_right_defult_gray_01.avif" alt="호버 전" class="bs">
+                            <img src="img/ic_arrow_right_selected_white_01.avif" alt="호버 후" class="hoimg">
+                        </div>
+                    </a>
+                </div>
+                <img src="	https://www.cmsedi.or.kr/resources/images/cms/main/img_cms_experience.webp" alt="남성캐릭터"
+                    class="pc">
+            </div>
+            <div class="right">
+                <h3>CMS 온라인 신청</h3>
+                <p>고객별로 최적화된 자금관리 솔루션을 제안해 드릴게요</p>
+                <div class="bt_box">
+                    <a href="javascript:void(0)">
+                        <span>온라인 신청하기</span>
+                        <div class="img_box">
+                            <img src="img/ic_arrow_right_defult_gray_01.avif" alt="호버 전" class="bs">
+                            <img src="img/ic_arrow_right_selected_white_01.avif" alt="호버 후" class="hoimg">
+                        </div>
+                    </a>
+                </div>
+                <img src="https://www.cmsedi.or.kr/resources/images/cms/main/img_cms_subscribe.webp" alt="여성캐릭터"
+                    class="pc">
+            </div>
+        </section>
+        <section class="main3">
+            <div class="container">
+                <div class="m3title">
+                    <h2>나만의 CMS 파트너</h2>
+                    <p>업종별 공식 협력사를 통해 전문적인 상담을 받아보세요.</p>
+                </div>
+                <div class="swiper mainpage3">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide partner1">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">세무회계</div>
+                                <div class="img_box">
+                                    <img src="img/ic_tax_accunting03.avif" alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>회계법인, 세무법인, 회계사무소
+                                        <br>세무사무소, 세무회계자문 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner2">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">후원</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_support03.webp"
+                                        alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>후원단체, 장학회, 봉사회 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner3">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">임대(렌탈)/할부</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_rent03.webp" alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>정수기렌탈, 가전기기렌탈, IT기기렌탈,
+                                        <br>자동차렌탈, 안전장비렌탈, 의료기기렌탈,
+                                        <br>할부금용 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner4">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">비영리</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_non_profit03.webp"
+                                        alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>자선단체, 연구소, 재단, 협동조합,
+                                        <br>노동조합, 협회, 동창회, 종교단체 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner5">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">IT 서비스</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_it_service03.webp"
+                                        alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>소프트웨어, 정보통신, 정보시스템,
+                                        <br>테크업체, 카드단말기 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner6">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">관리대행용역</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_management03.webp"
+                                        alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>건물관리, 시설관리, 전기안전관리,
+                                        <br>소방관리, 안전관리, 청소용역 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner7">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">어린이집/유치원</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_kindergarden03.webp"
+                                        alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>어린이집, 병설유치원,
+                                        <br>국공립유치원, 사립유치원 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner8">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">제조/도매/소매</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_manufacturing03.webp"
+                                        alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>제조업체, 마트, 도매물,
+                                        <br>도매유동센터 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner9">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">기타</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_etc_gray03.webp"
+                                        alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>화물운수, 학원 등</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="swiper-slide partner10">
+                            <a href="javascript:void(0)" class="service_box1">
+                                <div class="title">사회복지시설</div>
+                                <div class="img_box">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_social_welfare_facilities03.webp"
+                                        alt="">
+                                </div>
+                                <div class="txt_box">
+                                    <p class="subject">가입대상</p>
+                                    <p>사회복지법인, 복지재단, 사회복지관,
+                                        <br>사회복지회, 지역아동센터, 요양원 등
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="swiper-scrollbar" class="scr"></div>
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </section>
+        <section class="main4">
+            <div class="mainpage4">
+                <div class="m4_left">
+                    <div class="m4_leftbox1">
+                        <div class="m4title1">
+                            <h3>공지사항</h3>
+                            <a href="javascript:void(0)" class="dbg">
+                                더보기
+                                <span>
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_arrow_right_defult_gray_01.webp"
+                                        alt="">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/common/ic_arrow_on_blue.webp"
+                                        alt="" class="hoverimg">
+                                </span>
+                            </a>
+                        </div>
+                        <ul class="noti">
+                            <li>
+                                <a href="javascript:void(0)" class="mini_title">
+                                    <p class="subject_txt">
+                                        <span>서울보증보험사 온라인 증권 발급업무···</span>
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="신규게시물" class="new">
+                                        <p class="date">2025.07.17</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)" class="mini_title">
+                                    <p class="subject_txt"><span>CMS파일 송수신 일시 중단 6.23월···</span>
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2025.06.20</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)" class="mini_title">
+                                    <p class="subject_txt"><span>수협중앙회 금융기관코드 신설 안내···</span>
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2025.06.27</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)" class="mini_title">
+                                    <p class="subject_txt"><span>CMS 온라인 신규신청 계약 간소화 실···</span>
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2023.12.21</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)" class="mini_title">
+                                    <p class="subject_txt"><span>사회복지시설 CMS 온라인 상담페이···</span>
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2022.09.29</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)" class="mini_title">
+                                    <p class="subject_txt"><span>하나은행 업무 일시중단 안내</span>
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2025.07.21</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="m4_leftbox2">
+                        <div class="m4title2">
+                            <h3>자료실</h3>
+                            <a href="javascript:void(0)" class="dbg">
+                                더보기
+                                <span>
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_arrow_right_defult_gray_01.webp"
+                                        alt="">
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/common/ic_arrow_on_blue.webp"
+                                        alt="" class="hoverimg">
+                                </span>
+                            </a>
+                        </div>
+                        <ul class="noti">
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <p class="subject_txt">CMS 참가기관 계좌번호계 및···
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2025.01.02</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <p class="subject_txt">CMS 실시통보서 빌링원플러스···
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2023.10.31</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <p class="subject_txt">CMS 이용 신규신청서
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2025.05.14</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <p class="subject_txt">CMS 입출금이체 계좌변경 신청서
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2025.05.07</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <p class="subject_txt">CMS 참가기관 계좌번호체계 및···
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2025.01.24</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="javascript:void(0)">
+                                    <p class="subject_txt">실시간 계좌조회 등록 실시 통보서···
+                                    </p>
+                                    <div class="wjdfuf">
+                                        <img src="img/mo_ic_new_square_blue.png" alt="" class="new">
+                                        <p class="date">2025.12.13</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="m4_right">
+                    <div class="customer_center">
+                        <div class="top">
+                            <div class="title_box">
+                                <img src="img/ic_call_blue.avif" alt="고객센터">
+                                <h3 class="title_title1">고객센터</h3>
+                            </div>
+                            <a href="javascript:void(0)" onclick="ivr_popopen()">
+                                <button>
+                                    <span>단축번호 안내</span>
+                                    <img src="img/ic_question_mark_off_gray.avif" alt="" class="anf">
+                                    <img src="img/ic_questionmark_on_gray.avif" alt="호버이미지" class="hoverimg">
+                                </button>
+                            </a>
+                        </div>
+                        <div class="middle">
+                            <a href="javascript:void(0)">1577-5500</a>
+                            <div class="operating_hours">
+                                <div>
+                                    <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_time_gray.webp"
+                                        alt="시계">
+                                    <span>평일 09:00 ~ 17:45</span>
+                                </div>
+                                <p class="holiday">(토, 일, 공휴일 휴무)</p>
+                            </div>
+                            <img src="https://www.cmsedi.or.kr/resources/images/cms/main/img_customercenter.webp"
+                                alt="남성캐릭터" class="pc">
+                        </div>
+                        <div class="bottom">
+                            <ul class="fb">
+                                <li>
+                                    <a href="javascript:void(0)" class="icon_box">
+                                        <div class="img_box">
+                                            <img src="https://www.cmsedi.or.kr/resources/images/cms/main/btn_support_selected_light_gray.webp"
+                                                alt="흰색" class="bs">
+                                            <img src="https://www.cmsedi.or.kr/resources/images/cms/main/btn_support_selected.webp"
+                                                alt="파란색" class="hoverimg">
+                                        </div>
+                                        <p class="text_box">원격지원상담</p>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)" class="icon_box">
+                                        <div class="img_box">
+                                            <img src="https://www.cmsedi.or.kr/resources/images/cms/main/btn_inquiry_defult_gray.webp"
+                                                alt="흰색" class="bs">
+                                            <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_inquiry_selected.webp"
+                                                alt="파란색" class="hoverimg">
+                                        </div>
+                                        <p class="text_box"> 1:1문의</p>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)" class="icon_box">
+                                        <div class="img_box">
+                                            <img src="https://www.cmsedi.or.kr/resources/images/cms/main/btn_faq_defult_light_gray.webp"
+                                                alt="흰색" class="bs">
+                                            <img src="https://www.cmsedi.or.kr/resources/images/cms/main/ic_faq_selected.webp"
+                                                alt="파란색" class="hoverimg">
+                                        </div>
+                                        <p class="text_box">FAQ</p>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <div class="footer_top">
+                <div class="ftr_nav">
+                    <a href="javascript:void(0)"> <span>개인정보처리방침</span .footer_top an></a>
+                    <a href="javascript:void(0)">이용약관</a>
+                    <a href="javascript:void(0)"> <span>고객서비스현장</span></a>
+                    <a href="javascript:void(0)"> <span>저작권정책</span></a>
+                    <a href="javascript:void(0)"> <span>오시는길</span></a>
+                </div>
+            </div>
+            <div class="footer_bottom">
+                <div class="ftr_info">
+                    <div class="logo">
+                        <img src="img/logo_kftc_gray.png" alt="금융결제원 로고">
+                    </div>
+                    <div class="address">
+                        <ul>
+                            <li>본관: (우)06220 서울특별시 강남구 논현로 432(역삼동 717번지)</li>
+                            <li>분당센터 : (우)13556 경기도 성남시 분당구 정자일로213번길 9 (정자동 10-3)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ftr_link">
+                    <a href="javascript:void(0)" class="security">보안 프로그램</a>
+                    <div class="familysite">
+                        <button class="fms">패밀리사이트</button>
+                        <div class="family_list">
+                            <div class="inner">
+                                <a href="javascript:void(0)">금융결제원</a>
+                                <a href="javascript:void(0)">계좌이체PG</a>
+                                <a href="javascript:void(0)">계좌정보통합관리</a>
+                                <a href="javascript:void(0)">금융인증센터</a>
+                                <a href="javascript:void(0)">물품대금결제</a>
+                                <a href="javascript:void(0)">오픈뱅킹</a>
+                                <a href="javascript:void(0)">기업 회계감사자료 온라인 발급</a>
+                                <a href="javascript:void(0)">EXK(국가간ATM·송금)</a>
+                                <a href="javascript:void(0)">어음정보센터(Knote)</a>
+                                <a href="javascript:void(0)">전자어음(U-note)</a>
+                                <a href="javascript:void(0)">비즈지로</a>
+                                <a href="javascript:void(0)">이지로</a>
+                                <a href="javascript:void(0)">인터넷지로</a>
+                                <a href="javascript:void(0)">전자수입인지</a>
+                                <a href="javascript:void(0)">카드로택스</a>
+                                <a href="javascript:void(0)">나라빌</a>
+                                <a href="javascript:void(0)">빌링원플러스</a>
+                                <a href="javascript:void(0)">지로EDI</a>
+                                <a href="javascript:void(0)">카드VAN</a>
+                                <a href="javascript:void(0)">트러스빌(전자세금)</a>
+                                <a href="javascript:void(0)">CMS</a>
+                                <a href="javascript:void(0)">현금카드</a>
+                                <a href="javascript:void(0)">마이데이터 중계서비스</a>
+                                <a href="javascript:void(0)">알고리즘 검증 통합포털</a>
+                                <a href="javascript:void(0)">전자금융포럼</a>
+                                <a href="javascript:void(0)">신용카드 PG</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ftr_cs">
+                    <div class="col">
+                        <h3>금융결제원 고객센터</h3>
+                        <p>1577-5500<span>(평일 09:00 ~ 17:45)</span></p>
+                    </div>
+                </div>
+                <div class="copyright">
+                    Copyright 2024. KFTC
+                    <i> (Korea Financial Telecommunications & Clearings Institute)</i>
+                    All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script>
+        var swiper1 = new Swiper(".mainpage1", {
+            loop: true,
+            autoplay: {
+                delay: 6000,
+                disableOnInteraction: false
+            },
+            pagination: {
+                el: ".mainpage1 .swiper-pagination",
+                clickable: true,
+            },
+        });
+
+        var swiper2 = new Swiper(".article3_sp", {
+            loop: true,
+            autoplay: {
+                delay: 8000,
+                disableOnInteraction: false
+            },
+            pagination: {
+                el: ".article3_sp .swiper-pagination",
+                clickable: true,
+            },
+            scrollbar: {
+                el: ".article3_sp .swiper-scrollbar",
+                draggable: true,
+            }
+        });
+
+
+        var swiper3 = new Swiper(".mainpage3", {
+            slidesPerView: 5,
+            slidesPerGroup: 3,
+            spaceBetween: 20,
+            speed: 2000,
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            scrollbar: {
+                el: ".swiper-scrollbar",
+                dragSize: 350,
+                freeMode: true,
+                freeModeMomentum: false,
+            },
+        });
+
+        document.querySelector('.gotop').addEventListener('click', function (e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+
+</html>
